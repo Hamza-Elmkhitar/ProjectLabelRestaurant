@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Orders Management</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/style/style.css">
+</head>
+<body>
+    <header>
+        <h2>Restaurant El Mkhitar</h2>
+        <button id="addOrderBtn"><i class="fa-solid fa-plus"></i> Add Request</button>
+    </header>
+
+    <div id="orderFormContainer" class="modal hidden">
+        <div class="modal-content">
+            <span id="closeForm" class="close">&times;</span>
+            <h3>Add New Order</h3>
+            <form id="orderForm">
+                <label for="customerName">Customer Name</label>
+                <input type="text" id="customerName" placeholder="Enter customer name" required>
+
+                <label for="tableNumber">Table Number</label>
+                <input type="number" id="tableNumber" placeholder="Enter table number" required>
+
+                <label for="orderDetails">Order Details</label>
+                <textarea id="orderDetails" placeholder="Enter order details" required></textarea>
+
+                <label for="orderStatus">Status</label>
+                <select id="orderStatus" required>
+                <option value="Pending">Pending</option>
+                <option value="Done">Done</option>
+                </select>
+
+                <button type="submit" class="submitBtn">Save Order</button>
+            </form>
+        </div>
+    </div>
+
+    <main>
+        <h3>Orders List</h3>
+        <table id="ordersTable">
+        <thead>
+            <tr>
+            <th>ID</th>
+            <th>Customer</th>
+            <th>Table</th>
+            <th>Details</th>
+            <th>Status</th>
+            <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+        </table>
+    </main>
+    <script src="script/script.js"></script>
+</body>
+</html>
